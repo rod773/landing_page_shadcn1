@@ -1,8 +1,10 @@
+import { HeroSection2 } from "@/components/ui/hero-section-2";
+
 
 export default function Home() {
   return (
     <div>
-    <h1>Landing Page</h1>
+    <HeroSection2/>
     </div>
   );
 }
